@@ -1,11 +1,11 @@
 # Homepage
-title :Heading
+title :Heading <br>
 subtitle :RichText
 
 # Standard
-title :Heading
-subtitle :Heading
-image :Image
+title :Heading <br>
+subtitle :Heading <br>
+image :Image <br>
 chapters :Group
 
 # Chapter
