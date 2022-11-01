@@ -15,8 +15,10 @@ Op deze schets zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0
 
 # 💻 XD Ontwerpen
 ## Page
-![page1](https://user-images.githubusercontent.com/70703948/199247322-5ee1e043-e944-4d59-ab72-faeaed49c331.png)
-![page2](https://user-images.githubusercontent.com/70703948/199247328-b07159c9-a3bf-413d-a6f6-3f1bc393f000.png)
-![page3](https://user-images.githubusercontent.com/70703948/199247331-4d019488-121a-4495-a4f8-5e5028235a0e.png)
+
+![wiki1](https://user-images.githubusercontent.com/70703948/199250640-d42216d0-f42f-4341-b087-e047a8704dac.png)
+![Wiki2](https://user-images.githubusercontent.com/70703948/199250647-bd800a14-c30e-4deb-96a5-303a7320024b.png)
+![wiki3](https://user-images.githubusercontent.com/70703948/199250652-b36a7306-ca84-4e20-9f9a-9ee858b10fbb.png)
+
 
 ## Navigatie
