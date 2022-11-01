@@ -1,4 +1,4 @@
-# Homepagina
+# 🏠 Homepagina
 Van de homepage is er maar een unieke pagina.<br>
 `<h1>` Pagina header `</h1>` <br> <br>
 `<section>` <br>
@@ -7,7 +7,7 @@ Van de homepage is er maar een unieke pagina.<br>
 &nbsp;&nbsp;&nbsp;`<img>`<br>
 `</section>`<br>
 
-# Page
+# 📄 Page
 Elke page bestaat uit een Hoofdstuk component en een Paragraaf. Er zijn 4 hoofdstukken en 21 paragrafen.
 ### Hoofdstuk
 `<h1>` Pagina header `</h1>` <br>
