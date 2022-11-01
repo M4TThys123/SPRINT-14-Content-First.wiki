@@ -16,10 +16,12 @@ Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` he
 
 # 💻 XD Ontwerpen
 ## Eerste versie van `page`
-
 ![wiki1](https://user-images.githubusercontent.com/70703948/199250640-d42216d0-f42f-4341-b087-e047a8704dac.png)
+Op `V1` heb ik de design keuze gemaakt om af te wijken van de originele website. Dat zie je aan het icoontje die ik in de pagina header heb gestopt. Daarnaast heb ik de heading niet meer in in het midden staan. En tenslotte heb ik het hoofdstuk omschrijving buiten de header gezet.
+Op `V2` heb ik het icoontje veranderd naar een robot.
+Op `V3` heb ik het hamburger menu icoon aangepast. Ik heb de ontwerp beslissing gemaakt om deze groter te maken na het testen op mijn mobiel. Daarnaast heb ik een functie toegevoegd, waarmee je kunt zien hoeveel artikelen je nog niet gelezen hebt.
 
-## Eerste iterateies van `navigatie`
+## Eerste iteraties van `navigatie`
 ![Wiki2](https://user-images.githubusercontent.com/70703948/199250647-bd800a14-c30e-4deb-96a5-303a7320024b.png)
 
 ## Tweede iterateies van `navigatie`
