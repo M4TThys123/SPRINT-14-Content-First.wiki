@@ -6,13 +6,15 @@
 &nbsp;&nbsp;&nbsp;`<img>`<br>
 `</section>`<br>
 
-# Hoofdstuk
+# Page
+Hoofdstuk
 `<h1>` Pagina header `</h1>` <br>
 `<p>` Pagina quote `</p>`<br>
 ***
-# Paragraaf
-&nbsp;&nbsp;&nbsp;`<h2>` - Section title `</h2>`<br>
-&nbsp;&nbsp;&nbsp;`<p>` Content x 4 `</p>`<br>
-&nbsp;&nbsp;&nbsp;`<img>`<br>
+Paragraaf
+`<span>` - Section title `</span>`<br>
+`<h2>` Content x 4 `</h2>`<br>
+`<section>`
+&nbsp;&nbsp;&nbsp;`<richText>` Paragraaf content `</richText>`
 `</section>`<br>
 
