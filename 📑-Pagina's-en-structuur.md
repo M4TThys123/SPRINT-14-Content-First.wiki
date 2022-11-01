@@ -1,3 +1,6 @@
+# ✍️ Papieren schets
+![Pagina’s en structuur](https://user-images.githubusercontent.com/70703948/199293596-c1b59078-dc9e-48ee-beb6-1dabf6bd18d5.png)
+
 # 🏠 Homepage
 De homepagina bestaat uit:
 *  De `nav` component
@@ -15,5 +18,3 @@ De homepagina bestaat uit:
 *  page `navigatie`
 *  De `footer` component
 
-# ✍️ Papieren schets
-![Pagina’s en structuur](https://user-images.githubusercontent.com/70703948/199293596-c1b59078-dc9e-48ee-beb6-1dabf6bd18d5.png)
