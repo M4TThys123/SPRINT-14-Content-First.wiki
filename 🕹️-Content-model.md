@@ -1,6 +1,7 @@
-# Homepage
+# Homepage (1)
+* Communication and Multimedia Design Midterm
 
-# 
+# Pages (21)
 ### 1.0 Beoogde leerresultaten
 * 1.1 Humanity-centered digital designers
 * 1.2 Competenties
