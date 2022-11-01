@@ -11,10 +11,10 @@ Hoofdstuk
 `<h1>` Pagina header `</h1>` <br>
 `<p>` Pagina quote `</p>`<br>
 ***
-Paragraaf
+Paragraaf<br>
 `<span>` - Section title `</span>`<br>
 `<h2>` Content x 4 `</h2>`<br>
-`<section>`
-&nbsp;&nbsp;&nbsp;`<richText>` Paragraaf content `</richText>`
+`<section>`<br>
+&nbsp;&nbsp;&nbsp;`<richText>` Paragraaf content `</richText>`<br>
 `</section>`<br>
 
