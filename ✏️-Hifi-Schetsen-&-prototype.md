@@ -15,11 +15,15 @@ Op deze schets zie je ```Paragraaf 1.2``` met aan de bovenkant de `Hoofdstuk 1.0
 Op deze schets zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` header. Daarnaast bevat deze schets mijn vorige en volgende component waarmee je door de pagina's kunt sliden.
 
 # 💻 XD Ontwerpen
-## Page
+## Eerste versie van `page`
 
 ![wiki1](https://user-images.githubusercontent.com/70703948/199250640-d42216d0-f42f-4341-b087-e047a8704dac.png)
+
+## Eerste iterateies van `navigatie`
 ![Wiki2](https://user-images.githubusercontent.com/70703948/199250647-bd800a14-c30e-4deb-96a5-303a7320024b.png)
+
+## Tweede iterateies van `navigatie`
 ![wiki3](https://user-images.githubusercontent.com/70703948/199250652-b36a7306-ca84-4e20-9f9a-9ee858b10fbb.png)
 
 
-## Navigatie
+
