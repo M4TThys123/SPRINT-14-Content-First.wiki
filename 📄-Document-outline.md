@@ -1,5 +1,5 @@
 # Homepagina
-Van de homepage is er maar een unieke pagina.
+Van de homepage is er maar een unieke pagina.<br>
 `<h1>` Pagina header `</h1>` <br> <br>
 `<section>` <br>
 &nbsp;&nbsp;&nbsp;`<h2>` - Section title `</h2>`<br>
@@ -8,6 +8,7 @@ Van de homepage is er maar een unieke pagina.
 `</section>`<br>
 
 # Page
+Elke page bestaat uit een Hoofdstuk component en een Paragraaf. Er zijn 4 hoofdstukken en 21 paragrafen.
 ### Hoofdstuk
 `<h1>` Pagina header `</h1>` <br>
 `<p>` Pagina quote `</p>`<br>
