@@ -7,7 +7,7 @@
 `</section>`<br>
 
 # Page
-Hoofdstuk
+Hoofdstuk <br>
 `<h1>` Pagina header `</h1>` <br>
 `<p>` Pagina quote `</p>`<br>
 ***
