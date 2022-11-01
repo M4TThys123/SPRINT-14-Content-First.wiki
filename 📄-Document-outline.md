@@ -21,4 +21,5 @@ Elke page bestaat uit een Hoofdstuk component en een Paragraaf. Er zijn 4 hoofds
 `</section>`<br>
 
 # ✍️ Papieren schets
-![IMG_4084](https://user-images.githubusercontent.com/70703948/199280861-3f497327-6939-4d41-b3e9-5d6d80b36b67.JPG)
+![Document outline](https://user-images.githubusercontent.com/70703948/199284147-5d5f9e1f-22b5-4f87-8005-6fd64fb51df2.png)
+
