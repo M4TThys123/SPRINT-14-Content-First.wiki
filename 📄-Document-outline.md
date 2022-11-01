@@ -14,8 +14,8 @@ Elke page bestaat uit een Hoofdstuk component en een Paragraaf. Er zijn 4 hoofds
 `<p>` Pagina quote `</p>`<br>
 ***
 ### Paragraaf
-`<span>` - Section title `</span>`<br>
-`<h2>` Content x 4 `</h2>`<br> <br>
+`<span>` Paragraaf nummer `</span>`<br>
+`<h2>` Paragraaf titel `</h2>`<br> <br>
 `<section>`<br>
 &nbsp;&nbsp;&nbsp;`<richText>` Paragraaf content `</richText>`<br>
 `</section>`<br>
