@@ -1,4 +1,5 @@
 # Homepagina
+Van de homepage is er maar een unieke pagina.
 `<h1>` Pagina header `</h1>` <br> <br>
 `<section>` <br>
 &nbsp;&nbsp;&nbsp;`<h2>` - Section title `</h2>`<br>
@@ -7,11 +8,11 @@
 `</section>`<br>
 
 # Page
-Hoofdstuk <br>
+### Hoofdstuk
 `<h1>` Pagina header `</h1>` <br>
 `<p>` Pagina quote `</p>`<br>
 ***
-Paragraaf<br>
+### Paragraaf
 `<span>` - Section title `</span>`<br>
 `<h2>` Content x 4 `</h2>`<br> <br>
 `<section>`<br>
